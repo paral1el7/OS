@@ -4,19 +4,19 @@ from mmu import MMU
 
 class RandMMU(MMU):
     def __init__(self, frames: int):
-        # 统计
+        # Statistics
         self.capacity = frames
         self.debug = False
         self.disk_reads = 0
         self.disk_writes = 0
         self.page_faults = 0
-        # 状态
+        # State
         self.frames = []          # list[{"page": int, "dirty": bool}]
         self.pos = {}             # page -> index in self.frames
-        # 可选：固定随机种子，便于复现实验
+        # Optional: fix random seed for reproducible experiments
         # random.seed(0)
 
-    # ---- 调试开关 ----
+    # ---- Debug switch ----
     def set_debug(self):  self.debug = True
     def reset_debug(self): self.debug = False
     def _dprint(self, *args):
@@ -25,13 +25,13 @@ class RandMMU(MMU):
     def _access(self, page_number: int, is_write: bool):
         idx = self.pos.get(page_number)
         if idx is not None:
-            # 命中
+            # Hit
             if is_write:
                 self.frames[idx]["dirty"] = True
             self._dprint(f"hit page={page_number} write={is_write} dirty={self.frames[idx]['dirty']}")
             return
 
-        # 缺页：读入 +1
+        # Page fault: read +1
         self.page_faults += 1
         self.disk_reads  += 1
         newf = {"page": page_number, "dirty": False}
@@ -44,7 +44,7 @@ class RandMMU(MMU):
             self._dprint(f"load page={page_number} into free frame dirty={newf['dirty']}")
             return
 
-        # 随机淘汰
+        # Random eviction
         victim_idx = random.randrange(0, self.capacity)
         victim = self.frames[victim_idx]
         if victim["dirty"]:
@@ -57,11 +57,11 @@ class RandMMU(MMU):
         self.pos[page_number] = victim_idx
         self._dprint(f"load page={page_number} at frame={victim_idx} dirty={newf['dirty']}")
 
-    # ---- 对外接口 ----
+    # ---- External interface ----
     def read_memory(self, page_number: int):  self._access(page_number, False)
     def write_memory(self, page_number: int): self._access(page_number, True)
 
-    # ---- 统计接口 ----
+    # ---- Statistics interface ----
     def get_total_disk_reads(self) -> int:   return self.disk_reads
     def get_total_disk_writes(self) -> int:  return self.disk_writes
     def get_total_page_faults(self) -> int:  return self.page_faults

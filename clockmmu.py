@@ -3,18 +3,18 @@ from mmu import MMU
 
 class ClockMMU(MMU):
     def __init__(self, frames: int):
-        # 统计
+        # Statistics
         self.capacity = frames
         self.debug = False
         self.disk_reads = 0
         self.disk_writes = 0
         self.page_faults = 0
-        # 状态：每帧 meta = {"page": int, "dirty": bool, "ref": int}
+        # State: each frame meta = {"page": int, "dirty": bool, "ref": int}
         self.frames = []
         self.pos = {}   # page -> index
-        self.hand = 0   # 时钟指针
+        self.hand = 0   # clock pointer
 
-    # ---- 调试开关 ----
+    # ---- Debug switch ----
     def set_debug(self):  self.debug = True
     def reset_debug(self): self.debug = False
     def _dprint(self, *args):
@@ -31,7 +31,7 @@ class ClockMMU(MMU):
         self._dprint(f"hit page={fr['page']} write={is_write} dirty={fr['dirty']} ref=1")
 
     def _find_victim_idx(self):
-        # 寻找第一个 ref==0 的帧；遇到 ref==1 就清零并继续
+        # Find the first frame with ref==0; when encountering ref==1, clear it and continue
         while True:
             fr = self.frames[self.hand]
             if fr["ref"] == 0:
@@ -77,11 +77,11 @@ class ClockMMU(MMU):
         else:
             self._bring_in(page, is_write)
 
-    # ---- 对外接口 ----
+    # ---- External interface ----
     def read_memory(self, page_number: int):  self._access(page_number, False)
     def write_memory(self, page_number: int): self._access(page_number, True)
 
-    # ---- 统计接口 ----
+    # ---- Statistics interface ----
     def get_total_disk_reads(self) -> int:   return self.disk_reads
     def get_total_disk_writes(self) -> int:  return self.disk_writes
     def get_total_page_faults(self) -> int:  return self.page_faults
