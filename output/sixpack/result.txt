@@ -1,0 +1,126 @@
+========== sixpack.trace 4 rand quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 354580
+total disk writes: 89488
+page fault rate: 0.3546
+
+========== sixpack.trace 4 lru quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 282620
+total disk writes: 71260
+page fault rate: 0.2826
+
+========== sixpack.trace 4 clock quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 329368
+total disk writes: 88943
+page fault rate: 0.3294
+
+========== sixpack.trace 8 rand quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 230446
+total disk writes: 54562
+page fault rate: 0.2304
+
+========== sixpack.trace 8 lru quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 176496
+total disk writes: 32717
+page fault rate: 0.1765
+
+========== sixpack.trace 8 clock quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 191760
+total disk writes: 40261
+page fault rate: 0.1918
+
+========== sixpack.trace 32 rand quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 88909
+total disk writes: 19593
+page fault rate: 0.0889
+
+========== sixpack.trace 32 lru quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 67747
+total disk writes: 13730
+page fault rate: 0.0677
+
+========== sixpack.trace 32 clock quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 70849
+total disk writes: 14432
+page fault rate: 0.0708
+
+========== sixpack.trace 64 rand quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 51929
+total disk writes: 12774
+page fault rate: 0.0519
+
+========== sixpack.trace 64 lru quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 41186
+total disk writes: 9672
+page fault rate: 0.0412
+
+========== sixpack.trace 64 clock quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 41949
+total disk writes: 9947
+page fault rate: 0.0419
+
+========== sixpack.trace 256 rand quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 15686
+total disk writes: 5440
+page fault rate: 0.0157
+
+========== sixpack.trace 256 lru quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 11240
+total disk writes: 4092
+page fault rate: 0.0112
+
+========== sixpack.trace 256 clock quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 11876
+total disk writes: 4319
+page fault rate: 0.0119
+
+========== sixpack.trace 512 rand quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 8849
+total disk writes: 3481
+page fault rate: 0.0088
+
+========== sixpack.trace 512 lru quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 5823
+total disk writes: 2444
+page fault rate: 0.0058
+
+========== sixpack.trace 512 clock quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 6119
+total disk writes: 2587
+page fault rate: 0.0061
+

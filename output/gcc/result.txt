@@ -1,0 +1,126 @@
+========== gcc.trace 4 rand quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 316111
+total disk writes: 54552
+page fault rate: 0.3161
+
+========== gcc.trace 4 lru quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 243809
+total disk writes: 43187
+page fault rate: 0.2438
+
+========== gcc.trace 4 clock quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 276968
+total disk writes: 51481
+page fault rate: 0.2770
+
+========== gcc.trace 8 rand quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 217500
+total disk writes: 37427
+page fault rate: 0.2175
+
+========== gcc.trace 8 lru quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 171186
+total disk writes: 23983
+page fault rate: 0.1712
+
+========== gcc.trace 8 clock quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 181856
+total disk writes: 29401
+page fault rate: 0.1819
+
+========== gcc.trace 32 rand quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 106678
+total disk writes: 17292
+page fault rate: 0.1067
+
+========== gcc.trace 32 lru quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 84401
+total disk writes: 11737
+page fault rate: 0.0844
+
+========== gcc.trace 32 clock quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 87686
+total disk writes: 12293
+page fault rate: 0.0877
+
+========== gcc.trace 64 rand quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 74985
+total disk writes: 12235
+page fault rate: 0.0750
+
+========== gcc.trace 64 lru quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 59089
+total disk writes: 8863
+page fault rate: 0.0591
+
+========== gcc.trace 64 clock quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 61640
+total disk writes: 9346
+page fault rate: 0.0616
+
+========== gcc.trace 256 rand quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 31950
+total disk writes: 5741
+page fault rate: 0.0319
+
+========== gcc.trace 256 lru quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 25308
+total disk writes: 4231
+page fault rate: 0.0253
+
+========== gcc.trace 256 clock quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 26789
+total disk writes: 4528
+page fault rate: 0.0268
+
+========== gcc.trace 512 rand quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 16443
+total disk writes: 3386
+page fault rate: 0.0164
+
+========== gcc.trace 512 lru quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 10425
+total disk writes: 2173
+page fault rate: 0.0104
+
+========== gcc.trace 512 clock quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 11472
+total disk writes: 2398
+page fault rate: 0.0115
+

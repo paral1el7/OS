@@ -1,0 +1,126 @@
+========== swim.trace 4 rand quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 428237
+total disk writes: 57811
+page fault rate: 0.4282
+
+========== swim.trace 4 lru quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 346936
+total disk writes: 56045
+page fault rate: 0.3469
+
+========== swim.trace 4 clock quiet ==========
+total memory frames: 4
+events in trace: 1000000
+total disk reads: 380682
+total disk writes: 57213
+page fault rate: 0.3807
+
+========== swim.trace 8 rand quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 321318
+total disk writes: 54450
+page fault rate: 0.3213
+
+========== swim.trace 8 lru quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 285375
+total disk writes: 53614
+page fault rate: 0.2854
+
+========== swim.trace 8 clock quiet ==========
+total memory frames: 8
+events in trace: 1000000
+total disk reads: 293519
+total disk writes: 54327
+page fault rate: 0.2935
+
+========== swim.trace 32 rand quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 83448
+total disk writes: 18262
+page fault rate: 0.0834
+
+========== swim.trace 32 lru quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 48254
+total disk writes: 9674
+page fault rate: 0.0483
+
+========== swim.trace 32 clock quiet ==========
+total memory frames: 32
+events in trace: 1000000
+total disk reads: 53025
+total disk writes: 11140
+page fault rate: 0.0530
+
+========== swim.trace 64 rand quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 35458
+total disk writes: 8456
+page fault rate: 0.0355
+
+========== swim.trace 64 lru quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 21656
+total disk writes: 5687
+page fault rate: 0.0217
+
+========== swim.trace 64 clock quiet ==========
+total memory frames: 64
+events in trace: 1000000
+total disk reads: 22611
+total disk writes: 5844
+page fault rate: 0.0226
+
+========== swim.trace 256 rand quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 9236
+total disk writes: 2921
+page fault rate: 0.0092
+
+========== swim.trace 256 lru quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 5673
+total disk writes: 1866
+page fault rate: 0.0057
+
+========== swim.trace 256 clock quiet ==========
+total memory frames: 256
+events in trace: 1000000
+total disk reads: 5980
+total disk writes: 1973
+page fault rate: 0.0060
+
+========== swim.trace 512 rand quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 5149
+total disk writes: 1721
+page fault rate: 0.0051
+
+========== swim.trace 512 lru quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 3632
+total disk writes: 1159
+page fault rate: 0.0036
+
+========== swim.trace 512 clock quiet ==========
+total memory frames: 512
+events in trace: 1000000
+total disk reads: 3795
+total disk writes: 1218
+page fault rate: 0.0038
+
